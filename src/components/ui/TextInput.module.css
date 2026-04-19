@@ -1,0 +1,35 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(59,110,248,0.12); }
+.hasError { border-color: var(--color-danger) !important; }
+
+.textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.error {
+  font-size: 12px;
+  color: var(--color-danger);
+}
